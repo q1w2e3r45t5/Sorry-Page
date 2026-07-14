@@ -28,7 +28,7 @@ function openLetter(){
 function typeLetter(){
 
     let text =
-    "I am really sorry for what happened. I know my actions may have hurt you. I don't want to make excuses. I just want you to know that I truly value you and our bond. ❤️";
+    "I am really sorry for what happened. I know my actions may have hurt you. I don't want to make excuses. I just want you to know that I truly value you and our bond. I LOVE YOU❤️";
 
 
     let i = 0;
