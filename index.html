@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>A Message For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container" id="home">
+
+    <h1>Krithi wants to tell you something...</h1>
+
+    <p class="subtitle">
+        Please take a moment to read this ❤️
+    </p>
+
+    <button onclick="showEnvelope()">
+        Open Message 💌
+    </button>
+
+</div>
+
+
+<div class="container hidden" id="envelopePage">
+
+    <h1>A letter for you</h1>
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+    </div>
+
+    <p>
+        Click the envelope
+    </p>
+
+</div>
+
+
+<div class="container hidden" id="letterPage">
+
+    <h1>I'm Sorry ❤️</h1>
+
+    <p id="letter"></p>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
